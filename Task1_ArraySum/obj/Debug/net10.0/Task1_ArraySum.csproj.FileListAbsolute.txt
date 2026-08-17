@@ -1,0 +1,14 @@
+/home/hp/CSharp/Task1_ArraySum/bin/Debug/net10.0/Task1_ArraySum
+/home/hp/CSharp/Task1_ArraySum/bin/Debug/net10.0/Task1_ArraySum.deps.json
+/home/hp/CSharp/Task1_ArraySum/bin/Debug/net10.0/Task1_ArraySum.runtimeconfig.json
+/home/hp/CSharp/Task1_ArraySum/bin/Debug/net10.0/Task1_ArraySum.dll
+/home/hp/CSharp/Task1_ArraySum/bin/Debug/net10.0/Task1_ArraySum.pdb
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.GeneratedMSBuildEditorConfig.editorconfig
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.AssemblyInfoInputs.cache
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.AssemblyInfo.cs
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.csproj.CoreCompileInputs.cache
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.dll
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/refint/Task1_ArraySum.dll
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.pdb
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/Task1_ArraySum.genruntimeconfig.cache
+/home/hp/CSharp/Task1_ArraySum/obj/Debug/net10.0/ref/Task1_ArraySum.dll
